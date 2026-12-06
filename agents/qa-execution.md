@@ -1,7 +1,8 @@
 ---
 name: qa-execution
 description: QA Execution agent that mechanically executes predefined test steps against a live application. Pure observer - records raw outputs without analysis. Uses browser and terminal tools to interact with the system under test.
-model: ['GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['Gemini 4 Hydrogen (copilot)', 'GPT-6 Luna (copilot)', 'MAI Code 2 Flash (copilot)']
+antigravity-model: Gemini 4 Hydrogen (fast browser/terminal execution)
 tools: [execute, web]
 ---
 

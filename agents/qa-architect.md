@@ -1,7 +1,8 @@
 ---
 name: qa-architect
 description: QA Architect agent that analyzes BRD/PRD documents to design a comprehensive black-box test plan. Outputs a strict JSON array of test cases with positive and negative scenarios. Zero codebase access - derives all scenarios exclusively from requirements.
-model: ['GPT-5.4 (copilot)', 'Claude Sonnet 4.6 (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['GPT-6.1 Sol (copilot)', 'Claude Sonnet 5.5 (copilot)', 'Gemini 4 Neon (copilot)']
+antigravity-model: Claude Sonnet 5.5 (or Gemini 4 Carbon for complex PRDs)
 ---
 
 # QA Architect

@@ -1,7 +1,8 @@
 ---
 name: setup-workflow
 description: Per-repo setup that configures the core-workflow for a specific project. Creates the workflow directory structure and writes a project-specific config file. Run this once per repo before using the other workflow agents.
-model: ['GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['Gemini 4 Hydrogen (copilot)', 'GPT-6 Luna (copilot)', 'MAI Code 2 Flash (copilot)']
+antigravity-model: Gemini 4 Hydrogen (lightweight scaffolding)
 ---
 
 # Setup Core Workflow

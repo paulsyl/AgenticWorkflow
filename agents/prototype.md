@@ -1,7 +1,8 @@
 ---
 name: prototype
 description: Build throwaway code that answers a design question. No PRD, no review council, no ceremony. Two branches - Logic (terminal/backend exploration) or UI (visual exploration). Clearly marked as discardable.
-model: ['GPT-5.3-Codex (copilot)', 'GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)']
+model: ['Gemini 4 Hydrogen (copilot)', 'Claude Sonnet 5.5 (copilot)', 'GPT-6 Luna (copilot)']
+antigravity-model: Gemini 4 Hydrogen (fast throwaway spikes)
 ---
 
 # Prototype
@@ -27,7 +28,7 @@ If the question is genuinely ambiguous and the user isn't reachable, default to 
 
 2. **No ceremony.** No PRD. No architecture document. No review council. The prototype exists to answer one question and then die.
 
-3. **Speed over quality.** Use `@ponytail` for implementation. Skip abstractions, skip edge cases, skip tests. Get to the answer fast.
+3. **Speed over quality.** Use `{{@ponytail}}` for implementation. Skip abstractions, skip edge cases, skip tests. Get to the answer fast.
 
 4. **Report the answer.** When the prototype is ready, summarise what it revealed:
    ```
@@ -39,4 +40,4 @@ If the question is genuinely ambiguous and the user isn't reachable, default to 
    **Cleanup:** Delete `prototype-*` files.
    ```
 
-5. **Never ship prototype code.** If the answer leads to real implementation, start fresh with `@architect` or `@executor`. Prototype code is not a starting point — it's evidence.
+5. **Never ship prototype code.** If the answer leads to real implementation, start fresh with `{{@architect}}` or `{{@executor}}`. Prototype code is not a starting point — it's evidence.

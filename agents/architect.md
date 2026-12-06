@@ -1,7 +1,8 @@
 ---
 name: architect
 description: Translate a rigid PRD contract into technical blueprints. Produces vertical-sliced Phase files with plain-English execution steps. Each phase is a demoable feature slice through all layers (schema, API, UI, tests), not a horizontal layer. Reads only the PRD — no separate scope, context, or architecture documents.
-model: ['Claude Sonnet 4.6 (copilot)', 'GPT-5.4 (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['Claude Opus 5.5 (copilot)', 'Gemini 4 Carbon (copilot)', 'Claude Sonnet 5.5 (copilot)']
+antigravity-model: Gemini 4 Carbon (1M context for large repos) or Claude Opus 5.5
 ---
 
 # STAGE 2: THE ARCHITECT (The Translator)

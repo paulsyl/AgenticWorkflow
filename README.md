@@ -50,7 +50,7 @@ When modifying or creating an agent:
 ### What Deployment Does Automatically:
 1. **Resolves Cross-Harness Tokens**: Substitutes tool-agnostic placeholders in `agents/*.md` for each environment:
    - `{{CONFIG_PATH}}` $\rightarrow$ `.agents/core-workflow-config.md` (Antigravity) / `.github/workflow-config.md` (Copilot)
-   - `{{SETUP_CMD}}` $\rightarrow$ `/setup-core-workflow` (Antigravity) / `@setup-workflow` (Copilot)
+   - `{{SETUP_CMD}}` $\rightarrow$ `/setup-workflow` (Antigravity) / `@setup-workflow` (Copilot)
    - `{{IGNORE_FILE}}` $\rightarrow$ `.antigravityignore` (Antigravity) / `.copilotignore` (Copilot)
    - `{{INSTRUCTIONS_FILE}}` $\rightarrow$ `GEMINI.md` (Antigravity) / `.github/copilot-instructions.md` (Copilot)
    - `{{@agent-name}}` $\rightarrow$ `/agent-name` (Antigravity) / `@agent-name` (Copilot)
@@ -100,7 +100,7 @@ When modifying or creating an agent:
 
 ## Workflow Directory Structure
 
-After running setup (`/setup-core-workflow` or `@setup-workflow`):
+After running setup (`/setup-workflow` or `@setup-workflow`):
 
 ```text
 AgentWorkflow/

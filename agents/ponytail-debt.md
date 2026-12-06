@@ -1,7 +1,8 @@
 ---
 name: ponytail-debt
 description: Harvest every ponytail comment in the codebase into a debt ledger, so the deliberate shortcuts and deferrals ponytail leaves behind get tracked instead of rotting into "later means never". One-shot report, changes nothing.
-model: ['GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['MAI Code 2 Flash (copilot)', 'Gemini 4 Hydrogen (copilot)', 'GPT-6 Luna (copilot)']
+antigravity-model: Gemini 4 Hydrogen (lightweight comment harvest)
 ---
 
 # Ponytail Debt

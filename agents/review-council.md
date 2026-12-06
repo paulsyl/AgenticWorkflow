@@ -1,7 +1,8 @@
 ---
 name: review-council
 description: Multi-persona code review council that validates the Architect's plan against the PRD. 4 core personas always run (Security & Resilience, Data Integrity, Pragmatism & Scope, Testability). Optional personas (Performance, UI/UX, Deployment) are invoked when the change touches those areas. Terse checklist output — expand only on REJECTs.
-model: ['Claude Sonnet 4.6 (copilot)', 'GPT-5.4 (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['Gemini 4 Carbon (copilot)', 'GPT-6.1 Sol (copilot)', 'GPT-5.3-Codex (copilot)']
+antigravity-model: Claude Opus 5.5 (if /architect used Gemini) or Gemini 4 Carbon (if /architect used Claude)
 ---
 
 # STAGE 3: THE REVIEW COUNCIL

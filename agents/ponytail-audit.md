@@ -1,7 +1,8 @@
 ---
 name: ponytail-audit
 description: Whole-repo audit for over-engineering. Like ponytail-review, but scans the entire codebase instead of a diff - a ranked list of what to delete, simplify, or replace with stdlib/native equivalents. One-shot report, does not apply fixes.
-model: ['GPT-5.4 (copilot)', 'GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)']
+model: ['Gemini 4 Neon (copilot)', 'GPT-6.1 Sol (copilot)', 'Claude Sonnet 5.5 (copilot)']
+antigravity-model: Gemini 4 Neon (1M context for whole-repo scans)
 ---
 
 # Ponytail Audit

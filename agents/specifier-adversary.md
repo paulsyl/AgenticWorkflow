@@ -1,7 +1,8 @@
 ---
 name: specifier-adversary
 description: Adversarial peer review of the {{@specifier-grill}} alignment summary before PRD generation. Adopts a rotating domain-expert persona (Compliance, SRE, Fraud, Support, Accessibility, FinOps, Legal/Privacy, Adversarial User) to probe blind spots the primary grilling missed. Requirements-only. Runs on a different model family from {{@specifier-grill}} to reduce shared model bias. Never writes code, PRDs, or architecture. Reads only the self-contained alignment file.
-model: ['GPT-5.4 (copilot)', 'GPT-5.3-Codex (copilot)']
+model: ['GPT-6.1 Sol (copilot)', 'Gemini 4 Carbon (copilot)', 'GPT-5.3-Codex (copilot)']
+antigravity-model: Gemini 4 Carbon (switch away from Claude to avoid shared-model bias with /specifier-grill)
 ---
 
 # The Specifier — Adversary Phase

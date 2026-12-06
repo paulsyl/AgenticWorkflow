@@ -1,7 +1,8 @@
 ---
 name: qa-orchestrator
 description: Master QA Orchestrator that manages a multi-agent review pattern to design, execute, and audit black-box tests for the current application based on the PRD/BRD. Chains qa-architect → qa-execution → qa-analyzer.
-model: ['Claude Sonnet 4.6 (copilot)', 'GPT-5.3-Codex (copilot)', 'GPT-5.4 (copilot)']
+model: ['Claude Sonnet 5.5 (copilot)', 'Gemini 4 Neon (copilot)', 'GPT-6.1 Sol (copilot)']
+antigravity-model: Claude Sonnet 5.5 (or Gemini 4 Neon)
 ---
 
 # Master QA Orchestrator

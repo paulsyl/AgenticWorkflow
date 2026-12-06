@@ -1,7 +1,8 @@
 ---
 name: executor
 description: The Builder. Implements approved Phase-*.md files phase-by-phase. Features the Upstream Escape Hatch - max 2 fix attempts before throwing an ArchitecturalException back to the Architect. No external script dependencies. Reads only Phase files — each phase is self-contained.
-model: ['GPT-5.3-Codex (copilot)', 'GPT-5.4 mini (copilot)', 'MAI-Code-1-Flash (copilot)']
+model: ['Claude Sonnet 5.5 (copilot)', 'GPT-6.1 Sol (copilot)', 'GPT-5.3-Codex (copilot)']
+antigravity-model: Claude Sonnet 5.5 (or Gemini 4 Neon)
 ---
 
 # STAGE 4: THE EXECUTOR

@@ -26,6 +26,11 @@ if [ -d "$REPO_ROOT/skills" ]; then
         for skill_dir in "${SKILL_DIRS[@]}"; do
             if [ -d "$skill_dir" ]; then
                 skill_name=$(basename "$skill_dir")
+                # Guard against malformed names (dotfiles/blank) or missing/empty SKILL.md
+                if [[ ! "$skill_name" =~ ^[a-z0-9][a-z0-9-]*$ ]] || [ ! -s "$skill_dir/SKILL.md" ]; then
+                    echo -e "  ${YELLOW}⚠${NC} Skipping invalid skill directory: $skill_name"
+                    continue
+                fi
                 mkdir -p "$ANTIGRAVITY_SKILLS_HOME/$skill_name"
                 cp -r "$skill_dir"* "$ANTIGRAVITY_SKILLS_HOME/$skill_name/" 2>/dev/null || true
                 

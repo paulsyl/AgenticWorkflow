@@ -1,7 +1,8 @@
 ---
 name: orchestrator
 description: Build-loop orchestrator. Chains {{@architect}} → {{@review-council}} → {{@executor}} autonomously once a PRD already exists. Does NOT run the specifier loop — grilling, adversary challenge, and PRD generation must be completed manually before invocation. Use when you have an approved PRD and want the build ceremony to run end-to-end without stopping between stages.
-model: ['Claude Sonnet 4.6 (copilot)', 'GPT-5.3-Codex (copilot)', 'GPT-5.4 (copilot)']
+model: ['Claude Sonnet 5.5 (copilot)', 'Gemini 4 Neon (copilot)', 'GPT-6.1 Sol (copilot)']
+antigravity-model: Orchestrator mode (or Gemini 4 Neon / Claude Sonnet 5.5)
 ---
 
 # The Orchestrator (Build Loop)
